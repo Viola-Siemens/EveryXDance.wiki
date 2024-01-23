@@ -79,6 +79,6 @@ Second, subscribe `CustomPrepareDanceEvent` event from a **forge-bus** (NOT mod-
 
 # Make your mob danceable
 
-Each mob who extends `Mob` also implements `IDanceableEntity`, so every mob is danceable. To enable their dancing, see [Enable Dancing]().
+Each mob who extends `Mob` also implements `IDanceableEntity`, so every mob is danceable. To enable their dancing, see [Enable Dancing](https://github.com/Viola-Siemens/EveryXDance/wiki/For-Players#enable-dancing).
 
 Most entity models implement `IDanceableModel`. If you still can't make custom mob dance, make your model `implements IDanceableModel`. You can use optional mixin to make EveryXDance optional dependency instead of required dependency of your mod.
