@@ -41,7 +41,7 @@ Then, convert the project into modded entity.
 
 ![image](https://github.com/Viola-Siemens/EveryXDance/assets/31766783/8b96a6da-ef87-49dd-8755-98c6bce3a428)
 
-Next, switch to animate mod, create a new animation. Now design your mob's dancing animation, feel free to make it! Notice that it is recommend to make 1-second, 2-second, 4-second and 8-second animations.
+Next, switch to animate mode, create a new animation. Now design your mob's dancing animation, feel free to make it! Notice that it is recommend to make 1-second, 2-second, 4-second and 8-second animations.
 
 ![image](https://github.com/Viola-Siemens/EveryXDance/assets/31766783/ea22a4f6-1642-4d91-9f98-54237ddbf4a0)
 
@@ -63,7 +63,7 @@ Third, replace all `new Keyframe(...)` to `new DanceAnimationChannel.KeyframeHol
 
 Finally, add first parameter of `DanceAnimationChannel.rotation(...)`, `DanceAnimationChannel.position(...)` or `DanceAnimationChannel.scale(...)` function. The parameter refers to the length (in second) of a certain animation channel, and the parameter of `withLength()` should be divisible by all lengths of each channel - because each channel will loop from the beginning to the end in any loop of the entire animation.
 
-After the steps given above, you will get the correct code to add your own animation. If I don't make it clear, see [some presets given by the us](https://github.com/Viola-Siemens/EveryXDance/blob/dev/Forge-1.20.1/src/main/java/com/hexagram2021/everyxdance/client/animation/EveryXDanceAnimationPresets.java). If you still have trouble, please create a new issue to this repository and tell us what's puzzling you.
+After the steps given above, you will get the correct code to add your own animation. If I don't make it clear, see [some presets given by us](https://github.com/Viola-Siemens/EveryXDance/blob/dev/Forge-1.20.1/src/main/java/com/hexagram2021/everyxdance/client/animation/EveryXDanceAnimationPresets.java). If you still have trouble, please create a new issue to this repository and tell us what's puzzling you.
 
 ## Register the animation
 
