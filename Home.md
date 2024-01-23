@@ -1,0 +1,5 @@
+Welcome to the EveryXDance wiki!
+
+For mod developers and animators, please read [For Developers]() to get details for adding extra dance animations, or animation preparation pose for your custom mob.
+
+For players and modpack developers, please read [For Players]() to get details for editing config file.
